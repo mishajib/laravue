@@ -4,7 +4,6 @@
 /storage/*.key
 /vendor
 /.idea
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -13,3 +12,4 @@ npm-debug.log
 yarn-error.log
 .idea/laravue.iml
 .idea/php.xml
+config.bat
